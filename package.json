@@ -1,0 +1,12 @@
+{
+  "name": "krikbuzz-live",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix files/krikbuzz-backend/krikbuzz-backend start",
+    "dev": "npm --prefix client run dev",
+    "build": "npm --prefix files/krikbuzz-backend/krikbuzz-backend install && npm --prefix client install --include=dev && npm --prefix client run build",
+    "lint": "npm --prefix client run lint",
+    "test": "npm --prefix files/krikbuzz-backend/krikbuzz-backend test"
+  }
+}
