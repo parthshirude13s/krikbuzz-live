@@ -3,7 +3,7 @@ const { GoogleGenAI } = require('@google/genai');
 const client = process.env.GEMINI_API_KEY
   ? new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY })
   : null;
-const model = 'gemini-2.5-flash';
+const model = 'gemini-3.5-flash-lite';
 const blockedPatterns = [
   /\b(?:fuck|fucking|shit|bitch|asshole|bastard|cunt|motherfucker)\b/i,
   /\b(?:idiot|moron|retard|loser)\b/i,
